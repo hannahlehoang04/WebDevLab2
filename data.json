@@ -1,0 +1,29 @@
+{
+    "chart_title": "daily study hours distribution",
+    "data_points": [
+        {
+            "subject": "Math",
+            "hours": 8
+        },
+        {
+            "subject": "CS",
+            "hours": 12
+        },
+        {
+            "subject": "EngRish",
+            "hours": 5
+        },
+        {
+            "subject": "History",
+            "hours": 6
+        },
+        {
+            "subject": "Science",
+            "hours": 9
+        },
+        {
+            "subject": "Art",
+            "hours": 3
+        }
+    ]
+}
